@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "com.l33tfox.urai.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"MessageHandlerMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

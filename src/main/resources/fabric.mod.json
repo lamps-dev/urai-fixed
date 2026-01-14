@@ -1,0 +1,36 @@
+{
+	"schemaVersion": 1,
+	"id": "urai-fixed",
+	"version": "${version}",
+	"name": "U.R.A.I. Fixed",
+	"description": "Fixed version of U.R.A.I. with URL encoding support for API keys containing special characters. Respond to chat messages using Google Gemini AI API.",
+	"authors": [
+		"lamps-dev",
+		"L33tfox (original author)"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/mod/urai-fixed",
+		"sources": "https://github.com/lamps-dev/urai-fixed"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/urai/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"client": [
+          "com.l33tfox.urai.URAIClient"
+		],
+		"modmenu": [
+			"com.l33tfox.urai.ModMenuIntegration"
+		]
+	},
+	"mixins": [
+      "urai.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.3",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*",
+		"cloth-config": ">=21.11.150"
+	}
+}
